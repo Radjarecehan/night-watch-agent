@@ -1,0 +1,24 @@
+[2026-12-20T04:17:26.319Z] night-watch starting pid=15964 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T04:17:26.328Z] cycle 1 started (cycle-1-2026-12-20T04:17:24.341Z)
+[2026-12-20T04:17:26.372Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+(node:15964) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+[2026-12-20T04:17:28.997Z] watcher scan: SonarQube gate=NONE openIssues=0 measures={"bugs":"0","code_smells":"0","vulnerabilities":"0"}; dependencies=lodash@4.17.20->4.18.1 (outdated); safeTask=lodash 4.17.20->4.18.1; humanTasks=none
+[2026-12-20T04:17:29.000Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T04:17:44.779Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T04:17:55.087Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T04:17:55.089Z] tirion: handing fix to tirion --prompt (headless)
+[2026-12-20T04:18:08.175Z] tirion: exited status=0 outputChars=1848
+[2026-12-20T04:18:08.175Z] fixer: lodash 4.17.20 -> 4.18.1 via tirion
+[2026-12-20T04:18:08.333Z] fixer: sample tests passed
+[2026-12-20T04:18:10.567Z] fixer: SonarQube gate=NONE openIssues=0
+[2026-12-20T04:18:10.568Z] fixer: KEPT lodash 4.18.1 (tests green, gate not red)
+[2026-12-20T04:18:10.572Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T04:18:19.166Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T04:18:22.090Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T04:18:22.092Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T04:18:26.402Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T04:18:26.404Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T04:18:26.406Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T04:18:26.408Z] cycle 1 finished status=succeeded gate=NONE fixKept=true
+[2026-12-20T04:18:26.408Z] sleeping 1800s until next cycle; run ends at 2026-12-20T10:47:24.341Z

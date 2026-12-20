@@ -1,0 +1,318 @@
+[2026-12-20T04:03:31.056Z] night-watch starting pid=14320 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=true
+[2026-12-20T04:03:31.066Z] cycle 1 started (cycle-1-2026-12-20T04:03:29.743Z)
+[2026-12-20T04:03:31.118Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T04:03:34.348Z] watcher scan: SonarQube gate=NONE openIssues=0 measures={"bugs":"0","code_smells":"0","vulnerabilities":"0"}; dependencies=lodash@4.17.20->4.18.1 (outdated); safeTask=lodash 4.17.20->4.18.1; humanTasks=none
+[2026-12-20T04:03:34.351Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T04:03:50.115Z] checkpoint saved: phase=failed superstep=2 completed=[input,scan] next=[]
+[2026-12-20T04:03:50.119Z] cycle 1 finished status=failed gate=NONE fixKept=null
+[2026-12-20T04:03:50.120Z] night-watch finished
+[2026-12-20T04:04:04.969Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T04:04:07.212Z] watcher scan: SonarQube gate=NONE openIssues=0 measures={"bugs":"0","code_smells":"0","vulnerabilities":"0"}; dependencies=lodash@4.17.20->4.18.1 (outdated); safeTask=lodash 4.17.20->4.18.1; humanTasks=none
+[2026-12-20T04:04:07.215Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T04:04:22.962Z] checkpoint saved: phase=failed superstep=2 completed=[input,scan] next=[]
+[2026-12-20T04:06:02.238Z] night-watch starting pid=14707 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=true
+[2026-12-20T04:06:02.302Z] cycle 1 started (cycle-1-2026-12-20T04:06:00.430Z)
+[2026-12-20T04:06:02.383Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T04:06:05.135Z] watcher scan: SonarQube gate=NONE openIssues=0 measures={"bugs":"0","code_smells":"0","vulnerabilities":"0"}; dependencies=lodash@4.17.20->4.18.1 (outdated); safeTask=lodash 4.17.20->4.18.1; humanTasks=none
+[2026-12-20T04:06:05.138Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T04:06:12.949Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T04:06:12.951Z] tirion: handing fix to tirion --prompt (headless)
+[2026-12-20T04:07:37.267Z] tirion: exited status=0 outputChars=1913
+[2026-12-20T04:07:37.280Z] fixer: lodash 4.17.20 -> 4.18.1 via tirion
+[2026-12-20T04:07:37.466Z] fixer: sample tests passed
+[2026-12-20T04:07:39.562Z] fixer: SonarQube gate=NONE openIssues=0
+[2026-12-20T04:07:39.562Z] fixer: KEPT lodash 4.18.1 (tests green, gate not red)
+[2026-12-20T04:07:39.564Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T04:07:55.243Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T04:08:12.914Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T04:08:32.587Z] model fetch attempt 3 failed: fetch failed
+[2026-12-20T04:08:39.591Z] model fetch attempt 4 failed: Model stream stalled: Model provider night-watch-model sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).
+[2026-12-20T04:08:56.277Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T04:09:13.965Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T04:09:33.648Z] model fetch attempt 3 failed: fetch failed
+[2026-12-20T04:09:40.611Z] model fetch attempt 4 failed: Model stream stalled: Model provider night-watch-model sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).
+[2026-12-20T04:09:40.635Z] checkpoint saved: phase=failed superstep=4 completed=[input,scan,watcher,fix] next=[]
+[2026-12-20T04:09:40.639Z] cycle 1 finished status=failed gate=NONE fixKept=true
+[2026-12-20T04:09:40.640Z] night-watch finished
+[2026-12-20T04:17:26.319Z] night-watch starting pid=15964 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T04:17:26.328Z] cycle 1 started (cycle-1-2026-12-20T04:17:24.341Z)
+[2026-12-20T04:17:26.372Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T04:17:28.997Z] watcher scan: SonarQube gate=NONE openIssues=0 measures={"bugs":"0","code_smells":"0","vulnerabilities":"0"}; dependencies=lodash@4.17.20->4.18.1 (outdated); safeTask=lodash 4.17.20->4.18.1; humanTasks=none
+[2026-12-20T04:17:29.000Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T04:17:44.779Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T04:17:55.087Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T04:17:55.089Z] tirion: handing fix to tirion --prompt (headless)
+[2026-12-20T04:18:08.175Z] tirion: exited status=0 outputChars=1848
+[2026-12-20T04:18:08.175Z] fixer: lodash 4.17.20 -> 4.18.1 via tirion
+[2026-12-20T04:18:08.333Z] fixer: sample tests passed
+[2026-12-20T04:18:10.567Z] fixer: SonarQube gate=NONE openIssues=0
+[2026-12-20T04:18:10.568Z] fixer: KEPT lodash 4.18.1 (tests green, gate not red)
+[2026-12-20T04:18:10.572Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T04:18:19.166Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T04:18:22.090Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T04:18:22.092Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T04:18:26.402Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T04:18:26.404Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T04:18:26.406Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T04:18:26.408Z] cycle 1 finished status=succeeded gate=NONE fixKept=true
+[2026-12-20T04:18:26.408Z] sleeping 1800s until next cycle; run ends at 2026-12-20T10:47:24.341Z
+[2026-12-20T04:25:15.060Z] night-watch starting pid=2685 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T04:25:15.078Z] cycle 2 started (cycle-2-2026-12-20T04:17:24.341Z)
+[2026-12-20T04:25:15.106Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T04:25:16.817Z] watcher scan: SonarQube gate=NONE openIssues=0 measures={"bugs":"0","code_smells":"0","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T04:25:16.820Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T04:25:19.621Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T04:25:19.623Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T04:25:23.912Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T04:25:25.951Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T04:25:25.953Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T04:25:29.953Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T04:25:29.954Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T04:25:29.955Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T04:25:29.957Z] cycle 2 finished status=succeeded gate=NONE fixKept=false
+[2026-12-20T04:25:29.957Z] cycle mode: exiting; run continues until 2026-12-20T10:47:24.341Z
+[2026-12-20T04:55:50.624Z] night-watch starting pid=5298 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T04:55:50.658Z] cycle 3 started (cycle-3-2026-12-20T04:17:24.341Z)
+[2026-12-20T04:55:50.687Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T04:55:53.105Z] watcher scan: SonarQube gate=OK openIssues=0 measures={"bugs":"0","duplicated_lines_density":"0.0","code_smells":"0","ncloc":"853","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T04:55:53.108Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T04:55:56.129Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T04:55:56.131Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T04:55:58.707Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T04:56:00.675Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T04:56:00.677Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T04:56:03.736Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T04:56:03.738Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T04:56:03.739Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T04:56:03.740Z] cycle 3 finished status=succeeded gate=OK fixKept=false
+[2026-12-20T04:56:03.740Z] cycle mode: exiting; run continues until 2026-12-20T10:47:24.341Z
+[2026-12-20T05:25:49.320Z] night-watch starting pid=3426 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T05:25:49.336Z] cycle 4 started (cycle-4-2026-12-20T04:17:24.341Z)
+[2026-12-20T05:25:49.365Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T05:25:51.473Z] watcher scan: SonarQube gate=OK openIssues=0 measures={"bugs":"0","duplicated_lines_density":"0.0","code_smells":"0","ncloc":"853","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T05:25:51.476Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T05:26:07.237Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T05:26:24.797Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T05:26:32.103Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T05:26:32.106Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T05:26:47.654Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T05:26:52.505Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T05:26:54.856Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T05:26:54.858Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T05:27:10.419Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T05:27:15.045Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T05:27:15.048Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T05:27:15.049Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T05:27:15.051Z] cycle 4 finished status=succeeded gate=OK fixKept=false
+[2026-12-20T05:27:15.051Z] cycle mode: exiting; run continues until 2026-12-20T10:47:24.341Z
+[2026-12-20T05:55:51.019Z] night-watch starting pid=4680 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T05:55:51.042Z] cycle 5 started (cycle-5-2026-12-20T04:17:24.341Z)
+[2026-12-20T05:55:51.084Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T05:55:53.543Z] watcher scan: SonarQube gate=OK openIssues=0 measures={"bugs":"0","duplicated_lines_density":"0.0","code_smells":"0","ncloc":"853","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T05:55:53.553Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T05:55:56.354Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T05:55:56.358Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T05:55:59.378Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T05:56:01.759Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T05:56:01.762Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T05:56:04.747Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T05:56:04.749Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T05:56:04.751Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T05:56:04.752Z] cycle 5 finished status=succeeded gate=OK fixKept=false
+[2026-12-20T05:56:04.753Z] cycle mode: exiting; run continues until 2026-12-20T10:47:24.341Z
+[2026-12-20T06:25:50.790Z] night-watch starting pid=2716 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T06:25:50.833Z] cycle 6 started (cycle-6-2026-12-20T04:17:24.341Z)
+[2026-12-20T06:25:50.884Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T06:25:52.951Z] watcher scan: SonarQube gate=OK openIssues=0 measures={"bugs":"0","duplicated_lines_density":"0.0","code_smells":"0","ncloc":"853","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T06:25:52.953Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T06:25:58.171Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T06:25:58.174Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T06:26:00.757Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T06:26:02.900Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T06:26:02.903Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T06:26:08.108Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T06:26:08.110Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T06:26:08.111Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T06:26:08.112Z] cycle 6 finished status=succeeded gate=OK fixKept=false
+[2026-12-20T06:26:08.113Z] cycle mode: exiting; run continues until 2026-12-20T10:47:24.341Z
+[2026-12-20T06:55:49.638Z] night-watch starting pid=5865 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T06:55:49.692Z] cycle 7 started (cycle-7-2026-12-20T04:17:24.341Z)
+[2026-12-20T06:55:49.740Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T06:55:52.079Z] watcher scan: SonarQube gate=OK openIssues=0 measures={"bugs":"0","duplicated_lines_density":"0.0","code_smells":"0","ncloc":"853","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T06:55:52.082Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T06:55:59.181Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T06:55:59.184Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T06:56:01.946Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T06:56:03.610Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T06:56:03.612Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T06:56:06.818Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T06:56:06.819Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T06:56:06.821Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T06:56:06.822Z] cycle 7 finished status=succeeded gate=OK fixKept=false
+[2026-12-20T06:56:06.822Z] cycle mode: exiting; run continues until 2026-12-20T10:47:24.341Z
+[2026-12-20T07:25:48.353Z] night-watch starting pid=3440 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T07:25:48.370Z] cycle 8 started (cycle-8-2026-12-20T04:17:24.341Z)
+[2026-12-20T07:25:48.397Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T07:25:50.236Z] watcher scan: SonarQube gate=OK openIssues=0 measures={"bugs":"0","duplicated_lines_density":"0.0","code_smells":"0","ncloc":"853","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T07:25:50.239Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T07:26:05.910Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T07:26:23.463Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T07:26:43.022Z] model fetch attempt 3 failed: fetch failed
+[2026-12-20T07:26:50.323Z] model fetch attempt 4 failed: Model stream stalled: Model provider night-watch-model sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).
+[2026-12-20T07:27:07.377Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T07:27:24.952Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T07:27:44.507Z] model fetch attempt 3 failed: fetch failed
+[2026-12-20T07:27:51.823Z] model fetch attempt 4 failed: Model stream stalled: Model provider night-watch-model sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).
+[2026-12-20T07:28:15.394Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T07:28:32.938Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T07:28:52.512Z] model fetch attempt 3 failed: fetch failed
+[2026-12-20T07:28:59.809Z] model fetch attempt 4 failed: Model stream stalled: Model provider night-watch-model sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).
+[2026-12-20T07:29:16.869Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T07:29:34.427Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T07:29:53.997Z] model fetch attempt 3 failed: fetch failed
+[2026-12-20T07:30:01.317Z] model fetch attempt 4 failed: Model stream stalled: Model provider night-watch-model sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).
+[2026-12-20T07:30:01.329Z] watcher agent step failed ([object Object]); continuing to fix
+[2026-12-20T07:30:01.339Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T07:30:01.342Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T07:30:16.883Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T07:30:34.487Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T07:30:54.037Z] model fetch attempt 3 failed: fetch failed
+[2026-12-20T07:31:01.353Z] model fetch attempt 4 failed: Model stream stalled: Model provider night-watch-model sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).
+[2026-12-20T07:31:05.582Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T07:31:07.576Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T07:31:07.578Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T07:31:23.149Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T07:31:40.717Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T07:31:55.430Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T07:31:55.432Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T07:31:55.433Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T07:31:55.435Z] cycle 8 finished status=succeeded gate=OK fixKept=false
+[2026-12-20T07:31:55.435Z] cycle mode: exiting; run continues until 2026-12-20T10:47:24.341Z
+[2026-12-20T07:55:49.027Z] night-watch starting pid=5899 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T07:55:49.070Z] cycle 9 started (cycle-9-2026-12-20T04:17:24.341Z)
+[2026-12-20T07:55:49.109Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T07:55:50.849Z] watcher scan: SonarQube gate=OK openIssues=0 measures={"bugs":"0","duplicated_lines_density":"0.0","code_smells":"0","ncloc":"853","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T07:55:50.860Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T07:56:03.484Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T07:56:03.487Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T07:56:06.882Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T07:56:08.877Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T07:56:08.879Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T07:56:24.460Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T07:56:42.010Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T07:57:01.557Z] model fetch attempt 3 failed: fetch failed
+[2026-12-20T07:57:08.904Z] model fetch attempt 4 failed: Model stream stalled: Model provider night-watch-model sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).
+[2026-12-20T07:57:14.000Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T07:57:14.002Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T07:57:14.003Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T07:57:14.004Z] cycle 9 finished status=succeeded gate=OK fixKept=false
+[2026-12-20T07:57:14.005Z] cycle mode: exiting; run continues until 2026-12-20T10:47:24.341Z
+[2026-12-20T08:25:50.353Z] night-watch starting pid=2686 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T08:25:50.368Z] cycle 10 started (cycle-10-2026-12-20T04:17:24.341Z)
+[2026-12-20T08:25:50.404Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T08:25:52.701Z] watcher scan: SonarQube gate=OK openIssues=0 measures={"bugs":"0","duplicated_lines_density":"0.0","code_smells":"0","ncloc":"853","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T08:25:52.704Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T08:25:57.656Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T08:25:57.659Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T08:26:01.527Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T08:26:03.628Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T08:26:03.631Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T08:26:08.183Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T08:26:08.185Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T08:26:08.186Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T08:26:08.188Z] cycle 10 finished status=succeeded gate=OK fixKept=false
+[2026-12-20T08:26:08.188Z] cycle mode: exiting; run continues until 2026-12-20T10:47:24.341Z
+[2026-12-20T08:55:49.274Z] night-watch starting pid=3931 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T08:55:49.451Z] cycle 11 started (cycle-11-2026-12-20T04:17:24.341Z)
+[2026-12-20T08:55:49.512Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T08:55:51.988Z] watcher scan: SonarQube gate=OK openIssues=0 measures={"bugs":"0","duplicated_lines_density":"0.0","code_smells":"0","ncloc":"853","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T08:55:51.991Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T08:56:07.796Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T08:56:25.407Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T08:56:44.996Z] model fetch attempt 3 failed: fetch failed
+[2026-12-20T08:56:52.072Z] model fetch attempt 4 failed: Model stream stalled: Model provider night-watch-model sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).
+[2026-12-20T08:57:09.058Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T08:57:14.529Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T08:57:14.532Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T08:57:24.418Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T08:57:26.634Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T08:57:26.636Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T08:57:36.010Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T08:57:36.011Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T08:57:36.013Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T08:57:36.014Z] cycle 11 finished status=succeeded gate=OK fixKept=false
+[2026-12-20T08:57:36.014Z] cycle mode: exiting; run continues until 2026-12-20T10:47:24.341Z
+[2026-12-20T09:25:48.894Z] night-watch starting pid=6254 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T09:25:48.953Z] cycle 12 started (cycle-12-2026-12-20T04:17:24.341Z)
+[2026-12-20T09:25:49.000Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T09:25:51.030Z] watcher scan: SonarQube gate=OK openIssues=0 measures={"bugs":"0","duplicated_lines_density":"0.0","code_smells":"0","ncloc":"853","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T09:25:51.033Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T09:26:06.684Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T09:26:18.167Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T09:26:18.170Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T09:26:26.246Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T09:26:28.404Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T09:26:28.405Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T09:26:43.973Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T09:26:48.807Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T09:26:48.809Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T09:26:48.810Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T09:26:48.811Z] cycle 12 finished status=succeeded gate=OK fixKept=false
+[2026-12-20T09:26:48.812Z] cycle mode: exiting; run continues until 2026-12-20T10:47:24.341Z
+[2026-12-20T09:55:46.263Z] night-watch starting pid=9032 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T09:55:46.325Z] cycle 13 started (cycle-13-2026-12-20T04:17:24.341Z)
+[2026-12-20T09:55:46.412Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T09:55:48.880Z] watcher scan: SonarQube gate=OK openIssues=0 measures={"bugs":"0","duplicated_lines_density":"0.0","code_smells":"0","ncloc":"853","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T09:55:48.883Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T09:56:04.505Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T09:56:22.083Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T09:56:41.653Z] model fetch attempt 3 failed: fetch failed
+[2026-12-20T09:56:48.965Z] model fetch attempt 4 failed: Model stream stalled: Model provider night-watch-model sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).
+[2026-12-20T09:57:05.944Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T09:57:23.567Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T09:57:43.126Z] model fetch attempt 3 failed: fetch failed
+[2026-12-20T09:57:50.395Z] model fetch attempt 4 failed: Model stream stalled: Model provider night-watch-model sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).
+[2026-12-20T09:58:01.093Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T09:58:01.096Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T09:58:04.878Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T09:58:06.793Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T09:58:06.795Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T09:58:22.360Z] model fetch attempt 1 failed: fetch failed
+[2026-12-20T09:58:39.937Z] model fetch attempt 2 failed: fetch failed
+[2026-12-20T09:58:59.496Z] model fetch attempt 3 failed: fetch failed
+[2026-12-20T09:59:06.830Z] model fetch attempt 4 failed: Model stream stalled: Model provider night-watch-model sent no first byte of its streamed answer within 60 s (firstByteTimeoutMs). Send the turn again, or pick another model. To wait longer, raise firstByteTimeoutMs on the provider or set OMEGA_MODEL_FIRST_BYTE_TIMEOUT_MS (milliseconds; 0 turns the limit off).
+[2026-12-20T09:59:13.763Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T09:59:13.765Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T09:59:13.766Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T09:59:13.767Z] cycle 13 finished status=succeeded gate=OK fixKept=false
+[2026-12-20T09:59:13.768Z] cycle mode: exiting; run continues until 2026-12-20T10:47:24.341Z
+[2026-12-20T10:25:48.967Z] night-watch starting pid=2716 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T10:25:48.986Z] cycle 14 started (cycle-14-2026-12-20T04:17:24.341Z)
+[2026-12-20T10:25:49.019Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T10:25:51.176Z] watcher scan: SonarQube gate=OK openIssues=0 measures={"bugs":"0","duplicated_lines_density":"0.0","code_smells":"0","ncloc":"853","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T10:25:51.179Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T10:25:55.278Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T10:25:55.281Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T10:26:01.442Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T10:26:03.627Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T10:26:03.669Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T10:26:07.557Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T10:26:07.558Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T10:26:07.559Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T10:26:07.561Z] cycle 14 finished status=succeeded gate=OK fixKept=false
+[2026-12-20T10:26:07.561Z] cycle mode: exiting; run continues until 2026-12-20T10:47:24.341Z
+[2026-12-20T10:55:48.941Z] night-watch starting pid=3112 model=live gpt-6-luna via https://freemodel.in/v1 tirion=tirion 0.5.0.983+a793bae22837 tirionEnabled=true intervalMinutes=30 durationHours=6.5 once=false
+[2026-12-20T10:55:48.978Z] cycle 15 started (cycle-15-2026-12-20T04:17:24.341Z)
+[2026-12-20T10:55:49.043Z] checkpoint saved: phase=after_superstep superstep=0 completed=[input] next=[scan]
+[2026-12-20T10:55:51.139Z] watcher scan: SonarQube gate=OK openIssues=0 measures={"bugs":"0","duplicated_lines_density":"0.0","code_smells":"0","ncloc":"853","vulnerabilities":"0"}; dependencies=lodash@4.18.1->4.18.1; safeTask=none; humanTasks=none
+[2026-12-20T10:55:51.142Z] checkpoint saved: phase=after_superstep superstep=1 completed=[input,scan] next=[watcher]
+[2026-12-20T10:55:55.318Z] checkpoint saved: phase=after_superstep superstep=2 completed=[input,scan,watcher] next=[fix]
+[2026-12-20T10:55:55.320Z] checkpoint saved: phase=after_superstep superstep=3 completed=[input,scan,watcher,fix] next=[fixer]
+[2026-12-20T10:55:59.607Z] checkpoint saved: phase=after_superstep superstep=4 completed=[input,scan,watcher,fix,fixer] next=[verify]
+[2026-12-20T10:56:01.397Z] reporter: morning report written to runs/morning-report.md
+[2026-12-20T10:56:01.398Z] checkpoint saved: phase=after_superstep superstep=5 completed=[input,scan,watcher,fix,fixer,verify] next=[reporter]
+[2026-12-20T10:56:06.751Z] checkpoint saved: phase=after_superstep superstep=6 completed=[input,scan,watcher,fix,fixer,verify,reporter] next=[final]
+[2026-12-20T10:56:06.753Z] checkpoint saved: phase=after_superstep superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T10:56:06.754Z] checkpoint saved: phase=finished superstep=7 completed=[input,scan,watcher,fix,fixer,verify,reporter,final] next=[]
+[2026-12-20T10:56:06.755Z] cycle 15 finished status=succeeded gate=OK fixKept=false
+[2026-12-20T10:56:06.756Z] night-watch finished
