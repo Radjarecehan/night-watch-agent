@@ -1,0 +1,13 @@
+[provider_profiles.openai.authentication.primary]
+source = "environment"
+name = "OPENAI_API_KEY"
+
+[model_profiles.freemodel-luna]
+provider_profile = "openai"
+base_model = "gpt-6-luna"
+
+[roles]
+build = "freemodel-luna"
+plan = "freemodel-luna"
+ask = "freemodel-luna"
+utility = "freemodel-luna"

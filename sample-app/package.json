@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "lodash": "4.18.1"
+  },
+  "description": "Tiny sample app the night watch keeps up to date. lodash is pinned old on purpose so the Watcher has a real, safe patch bump to find.",
+  "name": "sample-app",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0"
+}
